@@ -6,7 +6,7 @@
 
 ## a)Running Environment
 
-### There are 2 ways to run Sparcraft-Synthesizer
+***There are 2 ways to run Sparcraft-Synthesizer***
 
 1. **Use the well set singularity mirror and run with it (Recommend)**
    1. Install the singularity in your Linux, [here](https://sylabs.io/guides/3.8/user-guide/quick_start.html#quick-installation-steps) is the tutorial
