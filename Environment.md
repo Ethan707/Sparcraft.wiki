@@ -4,11 +4,11 @@
 
 ***Attention: Modifying in C++ requires recompiling the file, but modifying in python does not require recompiling***
 
-## a)Running Environment
+## a) Running Environment
 
-***There are 2 ways to run Sparcraft-Synthesizer***
+***There are two ways to run Sparcraft-Synthesizer***
 
-1. **Use the well set singularity mirror and run with it (Recommend)**
+1. **Use the well-set singularity image and run with it (Recommend)**
    1. Install the singularity in your Linux, [here](https://sylabs.io/guides/3.8/user-guide/quick_start.html#quick-installation-steps) is the tutorial
    2. go to the `Sparcraft/scripts` folder
    3. run the command
@@ -18,11 +18,10 @@
    ```
 
 2. **Run on Ubuntu Environment or WSL2 (Ubuntu)**
-   1. Install these two libraries:
+   1. Install these two libraries **(Please must use Ubuntu here)**:
         * `libsdl2-dev`
         * `libsdl2-image-dev`
-        **Please must use Ubuntu here**
-
+        
    2. go to the `Sparcraft/scripts` folder
    3. run the command
 
@@ -30,7 +29,7 @@
       python3 main.py {argument}
       ```
 
-## b)Building Environment/ Compiling Environment
+## b) Building Environment/ Compiling Environment
 
 Compilation Instructions:
 
@@ -38,7 +37,7 @@ Compilation Instructions:
    * `libsdl2-dev`
    * `libsdl2-image-dev`
 
-2. **Clone the BWAPI github repository somewhere on your system**
+2. **Clone the BWAPI GitHub repository somewhere on your system**
 
    ```bash
    git clone https://github.com/bwapi/bwapi.git
@@ -49,7 +48,7 @@ Compilation Instructions:
    **Attention: it is `bwapi/bwapi` here**
 
 4. If your `BWAPI_DIR` doesn't contain the file `svnrev.h`, you need to generate it using the vbs script in that dir
-   (note: this may have to be done in windows, but you can just copy the generated .h files to Linux and it will work)
+   (Note: this may have to be done in windows, but you can just copy the generated .h files to Linux and it will work)
 
 5. Run `make` in the SparCraft directory, the binary will go to the `SparCraft/bin` directory
 
