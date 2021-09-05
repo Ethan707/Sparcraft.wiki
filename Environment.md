@@ -13,15 +13,15 @@
    2. go to the `Sparcraft/scripts` folder
    3. run the command
 
-   ```bash
-   singularity exec project.sif python3 main.py {argument}
-   ```
+      ```bash
+      singularity exec project.sif python3 main.py {argument}
+      ```
 
+   > the detail of the argument can see the **Argument** section
 2. **Run on Ubuntu Environment or WSL2 (Ubuntu)**
    1. Install these two libraries **(Please must use Ubuntu here)**:
         * `libsdl2-dev`
         * `libsdl2-image-dev`
-        
    2. go to the `Sparcraft/scripts` folder
    3. run the command
 
@@ -29,7 +29,9 @@
       python3 main.py {argument}
       ```
 
-## b) Building Environment/ Compiling Environment
+      > the detail of the argument can see the **Argument** section
+
+## b) Building Environment
 
 Compilation Instructions:
 
@@ -51,5 +53,3 @@ Compilation Instructions:
    (Note: this may have to be done in windows, but you can just copy the generated .h files to Linux and it will work)
 
 5. Run `make` in the SparCraft directory, the binary will go to the `SparCraft/bin` directory
-
-6. go to `SparCraft/bin` and run `./SparCraft ../sample_experiment/sample_exp.txt`
